@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://bsky.app/profile/archiemedes.bsky.social">Bluesky 🦋</a> •
   <a href="https://www.linkedin.com/in/%C4%91i%E1%BB%87p-nguy%E1%BB%85n-ho%C3%A0ng-179b85278/">LinkedIn 🧑‍💻</a> • 
-  <a href="mailto:emailaddress@whatever.com">Email me 📧</a>
+  <a href="mailto:diepnh0312002@gmail.com">Email me 📧</a>
 </p>
 
 
